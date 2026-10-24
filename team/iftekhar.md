@@ -1,4 +1,6 @@
-# Md. Iftekharul Alam
+## About Me
+Learning version control with Git and GitHub Desktop.
 
-- Role: Maintainer
-- Preferred Language: Python
+## Skills
+- Python
+- Git & GitHub
