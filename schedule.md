@@ -1,5 +1,3 @@
-Project Schedule - Updated by muskan
-Project Schedule - Updated By Rabeya
 
 # Team Weekly Schedule
 
