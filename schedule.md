@@ -1,3 +1,5 @@
+Project Schedule - Initial Plan
+
 # Team Weekly Schedule
 
 | Day | Task | Assigned To |
